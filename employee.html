@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="empContainer">
+    <h2>Welcome to Karmic Canteen</h2>
+    <p>Select Work Location:</p>
+    <select id="location">
+      <option value="office">Main Office</option>
+      <option value="wfh">Work From Home</option>
+      <option value="other">Other</option>
+    </select>
+
+    <p>Select Plan:</p>
+    <select id="planType">
+      <option value="daily">Daily</option>
+      <option value="weekly">Weekly</option>
+    </select>
+
+    <h3>Choose Your Meals</h3>
+    <label>Breakfast:</label>
+    <select id="breakfast">
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+
+    <label>Lunch:</label>
+    <select id="lunch">
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+
+    <label>Snacks:</label>
+    <select id="snacks">
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+
+    <label>Dinner:</label>
+    <select id="dinner">
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select>
+
+    <button onclick="submitMeal()">Submit</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

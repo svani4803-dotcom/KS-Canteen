@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loginSection" class="container">
+    <h2>Admin Login</h2>
+    <input type="text" id="adminUser" placeholder="Username">
+    <input type="password" id="adminPass" placeholder="Password">
+    <button onclick="adminLogin(event)">Login</button>
+  </div>
+
+  <div id="reportSection" class="container hidden">
+    <h2>Canteen Order Report</h2>
+    <p>Breakfast Orders: <span id="breakfastCount">0</span></p>
+    <p>Lunch Orders: <span id="lunchCount">0</span></p>
+    <p>Snacks Orders: <span id="snacksCount">0</span></p>
+    <p>Dinner Orders: <span id="dinnerCount">0</span></p>
+    <button onclick="clearOrders()">Clear Orders</button>
+    <button onclick="adminLogout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
